@@ -165,6 +165,6 @@ appropriate external hosting option.
 
 ## Author
 
-**Your Name**
+**DANIEL J**
 
 If you find this project useful, consider giving the repository a ⭐.
